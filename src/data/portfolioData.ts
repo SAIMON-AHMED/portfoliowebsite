@@ -53,6 +53,7 @@ export const PROFILE = {
   relocation: "Open to relocation across the East Coast",
   workAuth: "F-1 Student — CPT Eligible (2026–2027 Internships & Co-ops)",
   email: "saimonahmed24793@gmail.com",
+  collegeEmail: "sahmed25@sfc.edu",
   photo: "./images/saimon-profile.jpg",
   resumeUrl: "./Saimon_Ahmed_Resume.pdf",
   university: {

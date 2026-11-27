@@ -72,6 +72,12 @@ export const Hero: React.FC<HeroProps> = ({ onSelectTab }) => {
           </div>
 
           <div className="social-row">
+            <a href={`mailto:${PROFILE.collegeEmail}`} className="social-chip">
+              {PROFILE.collegeEmail}
+            </a>
+            <a href={`mailto:${PROFILE.email}`} className="social-chip">
+              {PROFILE.email}
+            </a>
             <a href={PROFILE.links.github} target="_blank" rel="noreferrer" className="social-chip">
               <GithubIcon size={15} /> GitHub
             </a>

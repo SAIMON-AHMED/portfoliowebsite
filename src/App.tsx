@@ -105,6 +105,9 @@ export const App: React.FC = () => {
             <a href={`mailto:${PROFILE.email}`} className="social-chip">
               <Mail size={14} /> {PROFILE.email}
             </a>
+            <a href={`mailto:${PROFILE.collegeEmail}`} className="social-chip">
+              <Mail size={14} /> {PROFILE.collegeEmail}
+            </a>
             <a href={PROFILE.links.github} target="_blank" rel="noreferrer" className="social-chip">
               <GithubIcon size={14} /> GitHub
             </a>
