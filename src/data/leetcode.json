@@ -1,0 +1,231 @@
+{
+  "username": "Saimon98",
+  "profileUrl": "https://leetcode.com/u/Saimon98/",
+  "lastSynced": "2026-11-26T22:37:11.149637+00:00",
+  "badges": [
+    { "displayName": "50 Days Badge 2026", "creationDate": "2026-10-27" },
+    { "displayName": "50 Days Badge 2025", "creationDate": "2025-11-08" }
+  ],
+  "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
+  "stats": {
+    "total": 174,
+    "easy": 82,
+    "medium": 82,
+    "hard": 10
+  },
+  "topicBreakdown": [
+    {
+      "topic": "Arrays & Hashing",
+      "count": 12
+    },
+    {
+      "topic": "Dynamic Programming",
+      "count": 9
+    },
+    {
+      "topic": "Sliding Window & Two Pointers",
+      "count": 7
+    },
+    {
+      "topic": "Graphs, Trees & Backtracking",
+      "count": 8
+    },
+    {
+      "topic": "Strings & Math",
+      "count": 6
+    }
+  ],
+  "featuredProblems": [
+    {
+      "title": "Sudoku Solver",
+      "slug": "sudoku-solver",
+      "difficulty": "Hard",
+      "topics": [
+        "Backtracking",
+        "Matrix",
+        "Bitmasking"
+      ],
+      "language": "Python",
+      "notes": "Constraint-propagation + backtracking solver using row/column/box bitsets."
+    },
+    {
+      "title": "Edit Distance",
+      "slug": "edit-distance",
+      "difficulty": "Hard",
+      "topics": [
+        "Dynamic Programming",
+        "Strings"
+      ],
+      "language": "Python",
+      "notes": "Bottom-up Levenshtein distance optimized to O(min(m, n)) space."
+    },
+    {
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "topics": [
+        "Sliding Window",
+        "Hash Table",
+        "Strings"
+      ],
+      "language": "Python",
+      "notes": "Single-pass index-map sliding window achieving O(n) time."
+    },
+    {
+      "title": "Course Schedule",
+      "slug": "course-schedule",
+      "difficulty": "Medium",
+      "topics": [
+        "Graphs",
+        "Topological Sort",
+        "BFS/DFS"
+      ],
+      "language": "Python",
+      "notes": "Kahn's algorithm cycle detection over directed prerequisite DAGs."
+    },
+    {
+      "title": "Coin Change",
+      "slug": "coin-change",
+      "difficulty": "Medium",
+      "topics": [
+        "Dynamic Programming",
+        "Breadth-First Search"
+      ],
+      "language": "Python",
+      "notes": "1D unbounded knapsack DP minimizing transition overhead."
+    },
+    {
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "difficulty": "Medium",
+      "topics": [
+        "Arrays",
+        "Prefix Sum"
+      ],
+      "language": "Python",
+      "notes": "O(n) prefix/suffix pass without division in O(1) extra space."
+    }
+  ],
+  "recentSubmissions": [
+    {
+      "title": "Check if Every Row and Column Contains All Numbers",
+      "slug": "check-if-every-row-and-column-contains-all-numbers",
+      "url": "https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/",
+      "timestamp": "1793104504"
+    },
+    {
+      "title": "Valid Sudoku",
+      "slug": "valid-sudoku",
+      "url": "https://leetcode.com/problems/valid-sudoku/",
+      "timestamp": "1793103334"
+    },
+    {
+      "title": "Hamming Distance",
+      "slug": "hamming-distance",
+      "url": "https://leetcode.com/problems/hamming-distance/",
+      "timestamp": "1793020641"
+    },
+    {
+      "title": "Make Sum Divisible by P",
+      "slug": "make-sum-divisible-by-p",
+      "url": "https://leetcode.com/problems/make-sum-divisible-by-p/",
+      "timestamp": "1778983338"
+    },
+    {
+      "title": "Subarray Sums Divisible by K",
+      "slug": "subarray-sums-divisible-by-k",
+      "url": "https://leetcode.com/problems/subarray-sums-divisible-by-k/",
+      "timestamp": "1778453521"
+    },
+    {
+      "title": "Count Number of Nice Subarrays",
+      "slug": "count-number-of-nice-subarrays",
+      "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+      "timestamp": "1778441356"
+    },
+    {
+      "title": "Continuous Subarray Sum",
+      "slug": "continuous-subarray-sum",
+      "url": "https://leetcode.com/problems/continuous-subarray-sum/",
+      "timestamp": "1778439494"
+    },
+    {
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+      "timestamp": "1778376026"
+    },
+    {
+      "title": "Word Pattern",
+      "slug": "word-pattern",
+      "url": "https://leetcode.com/problems/word-pattern/",
+      "timestamp": "1778374367"
+    },
+    {
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "url": "https://leetcode.com/problems/isomorphic-strings/",
+      "timestamp": "1778373359"
+    },
+    {
+      "title": "4Sum II",
+      "slug": "4sum-ii",
+      "url": "https://leetcode.com/problems/4sum-ii/",
+      "timestamp": "1778372592"
+    },
+    {
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "url": "https://leetcode.com/problems/two-sum/",
+      "timestamp": "1778362536"
+    },
+    {
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "url": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "timestamp": "1778362016"
+    },
+    {
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "url": "https://leetcode.com/problems/happy-number/",
+      "timestamp": "1778360610"
+    },
+    {
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "url": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "timestamp": "1778359527"
+    },
+    {
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "url": "https://leetcode.com/problems/contains-duplicate/",
+      "timestamp": "1778354215"
+    },
+    {
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "url": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "timestamp": "1778353600"
+    },
+    {
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "url": "https://leetcode.com/problems/majority-element/",
+      "timestamp": "1778353038"
+    },
+    {
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+      "timestamp": "1778352656"
+    },
+    {
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "url": "https://leetcode.com/problems/ransom-note/",
+      "timestamp": "1778351964"
+    }
+  ]
+}
