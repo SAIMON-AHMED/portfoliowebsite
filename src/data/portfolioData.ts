@@ -190,11 +190,40 @@ export const PROJECTS: ProjectItem[] = [
 
 export const HOBBY_PROJECTS = [
   {
+    title: "LinguaKey (In Progress)",
+    badge: "In Progress • AI-Assisted Hobby Project",
+    description:
+      "AI-assisted hobby project exploring a real-time multilingual messaging platform with cross-language translation across mobile and backend clients. Currently in active development.",
+  },
+  {
     title: "Askesis Exam Prep (askesisprep.com)",
     badge: "Side / Hobby Project",
     description:
       "Personal side project exploring AI-assisted product development for SAT, ACT, GRE, GMAT, SHSAT, and NY Regents exam preparation. Directed and monitored AI coding agents to assemble and deploy the web application.",
     url: "https://askesisprep.com",
+  },
+];
+
+export const SECONDARY_CREDENTIALS = [
+  {
+    level: "12th Grade — Higher Secondary Certificate (HSC)",
+    board: "Board of Intermediate and Secondary Education, Sylhet",
+    institution: "Jalalabad Cantonment Public School & College",
+    year: "2017",
+    group: "Science",
+    gpa: "GPA 5.00 / 5.00",
+    certificatePdf: "./certificates/HSC_Certificate.pdf",
+    transcriptPdf: "./certificates/HSC_Transcripts.pdf",
+  },
+  {
+    level: "10th Grade — Secondary School Certificate (SSC)",
+    board: "Board of Intermediate and Secondary Education, Sylhet",
+    institution: "Police Line High School, Sylhet",
+    year: "2015",
+    group: "Science",
+    gpa: "GPA 5.00 / 5.00",
+    certificatePdf: "./certificates/SSC_Certificate.pdf",
+    transcriptPdf: "./certificates/SSC_Transcripts.pdf",
   },
 ];
 
@@ -355,6 +384,24 @@ export const CERTIFICATIONS: {
   pdfUrl?: string;
 }[] = [
   {
+    name: "Python Essentials 1",
+    issuer: "Cisco Networking Academy • Python Institute",
+    date: "October 21, 2026",
+    detail:
+      "Completed Python Essentials 1 offered by Networking Academy through the Cisco Networking Academy program (Cert ID: f5e80804-9f85-4c6c-a863-d895cd70edee).",
+    url: "https://www.credly.com/badges/532b2df3-c51b-4567-b21e-a26bafdee7e0/public_url",
+    pdfUrl: "./certificates/Cisco_Python_Essentials_1.pdf",
+  },
+  {
+    name: "Python Essentials 2",
+    issuer: "Cisco Networking Academy • OpenEDG Python Institute",
+    date: "November 9, 2026",
+    detail:
+      "Statement of Achievement for completing Python Essentials 2 (40 hours): multi-module Python 3 programs, OOP, and standard library engineering.",
+    url: "https://www.credly.com/badges/736e8526-966e-49d7-b3cf-192cabef8c33/public_url",
+    pdfUrl: "./certificates/Cisco_Python_Essentials_2.pdf",
+  },
+  {
     name: "Blockchain Specialization (4 Courses)",
     issuer: "University at Buffalo (SUNY) • Coursera",
     date: "May 31, 2024",
@@ -373,9 +420,13 @@ export const CERTIFICATIONS: {
     pdfUrl: "./certificates/BlockchainExpert_Certificate.pdf",
   },
   {
-    name: "Python Essentials 1 & 2 (70 Hours)",
-    issuer: "Cisco Networking Academy",
-    detail: "Python Essentials 1 (30 hrs) & Python Essentials 2 (40 hrs) — Comprehensive Python 3 programming, OOP, and standard library mastery.",
+    name: "Duolingo English Test — 125 Overall",
+    issuer: "Duolingo",
+    date: "December 30, 2023",
+    detail:
+      "Official Score: 125/160 Overall (Comprehension: 135, Literacy: 130, Conversation: 115, Production: 100).",
+    url: "https://certs.duolingo.com/41aee006f13d5ded95a27f725a32be27",
+    pdfUrl: "./certificates/Duolingo_English_Test.pdf",
   },
   {
     name: "PCPP1 (Certified Professional Python Programmer Level 1)",

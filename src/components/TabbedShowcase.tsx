@@ -8,6 +8,8 @@ import {
   Star,
   Award,
   BookOpen,
+  FileText,
+  X,
 } from "lucide-react";
 import { GithubIcon } from "./BrandIcons";
 import {
@@ -16,6 +18,7 @@ import {
   PUBLICATIONS,
   COURSEWORK,
   EDUCATION,
+  SECONDARY_CREDENTIALS,
   type CourseItem,
 } from "../data/portfolioData";
 import leetcodeData from "../data/leetcode.json";
@@ -36,6 +39,7 @@ interface TabbedShowcaseProps {
 
 export const TabbedShowcase: React.FC<TabbedShowcaseProps> = ({ activeTab, onTabChange }) => {
   const [repoMap, setRepoMap] = useState<Record<string, GitHubRepoInfo>>({});
+  const [activeDoc, setActiveDoc] = useState<{ title: string; url: string } | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -214,14 +218,16 @@ export const TabbedShowcase: React.FC<TabbedShowcaseProps> = ({ activeTab, onTab
                     <p className="card-desc">{hobby.description}</p>
                     <div className="card-footer">
                       <span>AI-Assisted Side Project</span>
-                      <a
-                        href={hobby.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="card-link"
-                      >
-                        <ExternalLink size={14} /> Visit Site
-                      </a>
+                      {hobby.url && (
+                        <a
+                          href={hobby.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="card-link"
+                        >
+                          <ExternalLink size={14} /> Visit Site
+                        </a>
+                      )}
                     </div>
                   </article>
                 ))}
@@ -325,6 +331,75 @@ export const TabbedShowcase: React.FC<TabbedShowcaseProps> = ({ activeTab, onTab
                 </div>
               );
             })}
+
+            <div className="course-group" style={{ marginTop: "2rem" }}>
+              <h3>Secondary Education Credentials (10th SSC &amp; 12th HSC)</h3>
+              <div className="cards-grid">
+                {SECONDARY_CREDENTIALS.map((sec) => (
+                  <article key={sec.level} className="card">
+                    <div className="card-top">
+                      <div>
+                        <h3>{sec.level}</h3>
+                        <div className="card-tagline">
+                          {sec.institution} • {sec.year}
+                        </div>
+                      </div>
+                      <span className="badge badge-live">{sec.gpa}</span>
+                    </div>
+                    <p className="card-desc">
+                      {sec.board} — Group: {sec.group}
+                    </p>
+                    <div className="card-footer">
+                      <span>Official Documents</span>
+                      <div className="card-links">
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setActiveDoc({
+                              title: `${sec.level} — Certificate`,
+                              url: sec.certificatePdf,
+                            })
+                          }
+                          className="card-link"
+                          style={{
+                            background: "none",
+                            border: "none",
+                            padding: 0,
+                            cursor: "pointer",
+                            font: "inherit",
+                            fontWeight: 600,
+                            whiteSpace: "nowrap",
+                          }}
+                        >
+                          <FileText size={14} /> Certificate
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setActiveDoc({
+                              title: `${sec.level} — Transcript`,
+                              url: sec.transcriptPdf,
+                            })
+                          }
+                          className="card-link"
+                          style={{
+                            background: "none",
+                            border: "none",
+                            padding: 0,
+                            cursor: "pointer",
+                            font: "inherit",
+                            fontWeight: 600,
+                            whiteSpace: "nowrap",
+                          }}
+                        >
+                          <FileText size={14} /> Transcript
+                        </button>
+                      </div>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </div>
           </div>
         )}
 
@@ -462,6 +537,79 @@ export const TabbedShowcase: React.FC<TabbedShowcaseProps> = ({ activeTab, onTab
           </div>
         )}
       </div>
+
+      {activeDoc && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={activeDoc.title}
+          onClick={() => setActiveDoc(null)}
+          style={{
+            position: "fixed",
+            inset: 0,
+            zIndex: 100,
+            background: "rgba(5, 8, 16, 0.82)",
+            backdropFilter: "blur(6px)",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            padding: "1.25rem",
+          }}
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            style={{
+              width: "min(920px, 100%)",
+              height: "min(85vh, 760px)",
+              background: "var(--bg-elevated)",
+              border: "1px solid var(--border-strong)",
+              borderRadius: "16px",
+              display: "flex",
+              flexDirection: "column",
+              overflow: "hidden",
+              boxShadow: "0 25px 60px rgba(0, 0, 0, 0.65)",
+            }}
+          >
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                padding: "0.85rem 1.15rem",
+                borderBottom: "1px solid var(--border)",
+              }}
+            >
+              <strong style={{ fontFamily: "Plus Jakarta Sans, sans-serif" }}>
+                {activeDoc.title}
+              </strong>
+              <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
+                <a
+                  href={activeDoc.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="card-link"
+                  style={{ fontSize: "0.85rem" }}
+                >
+                  <ExternalLink size={14} /> Open in New Tab
+                </a>
+                <button
+                  type="button"
+                  className="icon-btn"
+                  aria-label="Close document preview"
+                  onClick={() => setActiveDoc(null)}
+                >
+                  <X size={17} />
+                </button>
+              </div>
+            </div>
+            <iframe
+              src={activeDoc.url}
+              title={activeDoc.title}
+              style={{ flex: 1, width: "100%", border: "none", background: "#ffffff" }}
+            />
+          </div>
+        </div>
+      )}
     </section>
   );
 };

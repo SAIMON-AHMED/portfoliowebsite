@@ -1,7 +1,14 @@
 node_modules/
 dist/
 .DS_Store
+.env
 resume/*.aux
 resume/*.log
 resume/*.out
 resume/*.pdf
+LinguaKey/
+Capstone Projects/
+certificate & transcript/
+Portfolio_and_Resume_Coding_Agent_Brief.md
+Math Cryptology Presentation.pptx
+
