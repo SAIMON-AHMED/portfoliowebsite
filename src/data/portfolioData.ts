@@ -90,6 +90,7 @@ export const EDUCATION = [
     period: "Conferred: May 2026",
     honors: [
       "Magna Cum Laude",
+      "Senior Academic Medal (Charter Day Convocation)",
       "4x Consecutive Dean’s List Honoree",
       "President, St. Francis College Math Club",
       "President, Pi Mu Epsilon (PME) Honor Society Chapter",
