@@ -201,11 +201,11 @@ export const PUBLICATIONS: PublicationItem[] = [
   {
     id: "aucmcs-jacobian",
     title: "A Polynomial Public-Key Cryptosystem Based on Jacobian-Preserving Composition",
-    venue: "Annals of the University of Craiova - Mathematics and Computer Science Series (AUCMCS)",
+    venue: "Annals of the University of Craiova - Mathematics and Computer Science Series (AUCMCS) • Co-authored with Prof. Dr. Lavinia Ciungu",
     year: "2025",
     type: "Peer-Reviewed Paper",
     abstract:
-      "Co-authored peer-reviewed research introducing an algebraic public-key cryptosystem constructed from compositions of triangular and affine polynomial maps with unit Jacobian determinant, investigating invertibility guarantees and post-quantum security.",
+      "Co-authored with Prof. Dr. Lavinia Ciungu; peer-reviewed research introducing an algebraic public-key cryptosystem constructed from compositions of triangular and affine polynomial maps with unit Jacobian determinant, investigating invertibility guarantees and post-quantum security.",
     links: [
       { label: "Google Scholar", url: "https://scholar.google.com/citations?user=Zkc51cgAAAAJ&hl=en" },
       { label: "ORCID Record", url: "https://orcid.org/0009-0005-3912-6967" },
