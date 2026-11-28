@@ -32,6 +32,14 @@ interface GitHubRepoInfo {
   description: string | null;
 }
 
+interface LiveLeetCodeState {
+  username: string;
+  profileUrl: string;
+  stats: { total: number; easy: number; medium: number; hard: number };
+  badges?: { displayName: string; creationDate: string }[];
+  recentSubmissions?: { title: string; slug: string; url: string; timestamp: string }[];
+}
+
 interface TabbedShowcaseProps {
   activeTab: TabKey;
   onTabChange: (tab: TabKey) => void;
@@ -40,6 +48,24 @@ interface TabbedShowcaseProps {
 export const TabbedShowcase: React.FC<TabbedShowcaseProps> = ({ activeTab, onTabChange }) => {
   const [repoMap, setRepoMap] = useState<Record<string, GitHubRepoInfo>>({});
   const [activeDoc, setActiveDoc] = useState<{ title: string; url: string } | null>(null);
+  const [liveLeetCode, setLiveLeetCode] = useState<LiveLeetCodeState>(leetcodeData);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch("/api/leetcode")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: LiveLeetCodeState | null) => {
+        if (!cancelled && data && typeof data.stats?.total === "number") {
+          setLiveLeetCode((prev) => ({ ...prev, ...data }));
+        }
+      })
+      .catch(() => {
+        // Static fallback src/data/leetcode.json remains active locally/offline
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -416,41 +442,47 @@ export const TabbedShowcase: React.FC<TabbedShowcaseProps> = ({ activeTab, onTab
               }}
             >
               <div style={{ display: "flex", alignItems: "center", gap: "0.6rem", flexWrap: "wrap" }}>
-                <span className="badge badge-live">50 Days Badge 2026</span>
-                <span className="badge badge-live">50 Days Badge 2025</span>
-                <span className="badge badge-featured">Handle: {leetcodeData.username}</span>
+                {(liveLeetCode.badges || [
+                  { displayName: "50 Days Badge 2026", creationDate: "" },
+                  { displayName: "50 Days Badge 2025", creationDate: "" },
+                ]).map((b) => (
+                  <span key={b.displayName} className="badge badge-live">
+                    {b.displayName}
+                  </span>
+                ))}
+                <span className="badge badge-featured">Handle: {liveLeetCode.username}</span>
               </div>
               <a
-                href={leetcodeData.profileUrl}
+                href={liveLeetCode.profileUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="card-link"
               >
-                <ExternalLink size={14} /> View LeetCode Profile ({leetcodeData.username})
+                <ExternalLink size={14} /> View LeetCode Profile ({liveLeetCode.username})
               </a>
             </div>
 
             <div className="lc-summary">
               <div className="lc-stat-box">
-                <span className="num">{leetcodeData.stats.total}</span>
+                <span className="num">{liveLeetCode.stats.total}</span>
                 <span className="lbl">Total Solved</span>
               </div>
               <div className="lc-stat-box">
-                <span className="num diff-easy">{leetcodeData.stats.easy}</span>
+                <span className="num diff-easy">{liveLeetCode.stats.easy}</span>
                 <span className="lbl">Easy</span>
               </div>
               <div className="lc-stat-box">
-                <span className="num diff-medium">{leetcodeData.stats.medium}</span>
+                <span className="num diff-medium">{liveLeetCode.stats.medium}</span>
                 <span className="lbl">Medium</span>
               </div>
               <div className="lc-stat-box">
-                <span className="num diff-hard">{leetcodeData.stats.hard}</span>
+                <span className="num diff-hard">{liveLeetCode.stats.hard}</span>
                 <span className="lbl">Hard</span>
               </div>
             </div>
 
-            {Array.isArray(leetcodeData.recentSubmissions) &&
-              leetcodeData.recentSubmissions.length > 0 && (
+            {Array.isArray(liveLeetCode.recentSubmissions) &&
+              liveLeetCode.recentSubmissions.length > 0 && (
                 <div style={{ marginBottom: "1.75rem" }}>
                   <h3
                     style={{
@@ -462,7 +494,7 @@ export const TabbedShowcase: React.FC<TabbedShowcaseProps> = ({ activeTab, onTab
                     Recent Accepted Submissions
                   </h3>
                   <div className="course-grid">
-                    {leetcodeData.recentSubmissions.slice(0, 12).map((sub) => (
+                    {liveLeetCode.recentSubmissions.slice(0, 12).map((sub) => (
                       <a
                         key={`${sub.slug}-${sub.timestamp}`}
                         href={sub.url}
