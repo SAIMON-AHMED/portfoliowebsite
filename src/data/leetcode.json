@@ -1,10 +1,16 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-11-26T22:37:11.149637+00:00",
+  "lastSynced": "2026-11-28T18:02:04.462483+00:00",
   "badges": [
-    { "displayName": "50 Days Badge 2026", "creationDate": "2026-10-27" },
-    { "displayName": "50 Days Badge 2025", "creationDate": "2025-11-08" }
+    {
+      "displayName": "50 Days Badge 2026",
+      "creationDate": "2026-10-27"
+    },
+    {
+      "displayName": "50 Days Badge 2025",
+      "creationDate": "2025-11-08"
+    }
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
@@ -107,6 +113,12 @@
     }
   ],
   "recentSubmissions": [
+    {
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "url": "https://leetcode.com/problems/valid-palindrome/",
+      "timestamp": "1795882942"
+    },
     {
       "title": "Check if Every Row and Column Contains All Numbers",
       "slug": "check-if-every-row-and-column-contains-all-numbers",
@@ -220,12 +232,6 @@
       "slug": "first-unique-character-in-a-string",
       "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
       "timestamp": "1778352656"
-    },
-    {
-      "title": "Ransom Note",
-      "slug": "ransom-note",
-      "url": "https://leetcode.com/problems/ransom-note/",
-      "timestamp": "1778351964"
     }
   ]
 }
