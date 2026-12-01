@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-11-30T18:01:54.189348+00:00",
+  "lastSynced": "2026-12-01T00:03:13.911142+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -14,9 +14,9 @@
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
-    "total": 174,
+    "total": 175,
     "easy": 82,
-    "medium": 82,
+    "medium": 83,
     "hard": 10
   },
   "topicBreakdown": [
@@ -113,6 +113,12 @@
     }
   ],
   "recentSubmissions": [
+    {
+      "title": "Container With Most Water",
+      "slug": "container-with-most-water",
+      "url": "https://leetcode.com/problems/container-with-most-water/",
+      "timestamp": "1796074743"
+    },
     {
       "title": "Two Sum",
       "slug": "two-sum",
@@ -226,12 +232,6 @@
       "slug": "contains-duplicate",
       "url": "https://leetcode.com/problems/contains-duplicate/",
       "timestamp": "1778354215"
-    },
-    {
-      "title": "Sort Characters By Frequency",
-      "slug": "sort-characters-by-frequency",
-      "url": "https://leetcode.com/problems/sort-characters-by-frequency/",
-      "timestamp": "1778353600"
     }
   ]
 }
