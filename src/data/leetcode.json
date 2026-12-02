@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-01T18:02:40.896882+00:00",
+  "lastSynced": "2026-12-02T00:03:11.120767+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -114,6 +114,24 @@
   ],
   "recentSubmissions": [
     {
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "url": "https://leetcode.com/problems/valid-parentheses/",
+      "timestamp": "1796167160"
+    },
+    {
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "timestamp": "1796165167"
+    },
+    {
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+      "timestamp": "1796155604"
+    },
+    {
       "title": "Minimum Size Subarray Sum",
       "slug": "minimum-size-subarray-sum",
       "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
@@ -214,24 +232,6 @@
       "slug": "4sum-ii",
       "url": "https://leetcode.com/problems/4sum-ii/",
       "timestamp": "1778372592"
-    },
-    {
-      "title": "Two Sum",
-      "slug": "two-sum",
-      "url": "https://leetcode.com/problems/two-sum/",
-      "timestamp": "1778362536"
-    },
-    {
-      "title": "Contains Duplicate II",
-      "slug": "contains-duplicate-ii",
-      "url": "https://leetcode.com/problems/contains-duplicate-ii/",
-      "timestamp": "1778362016"
-    },
-    {
-      "title": "Happy Number",
-      "slug": "happy-number",
-      "url": "https://leetcode.com/problems/happy-number/",
-      "timestamp": "1778360610"
     }
   ]
 }
