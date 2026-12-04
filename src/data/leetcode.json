@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-04T12:01:50.464864+00:00",
+  "lastSynced": "2026-12-04T18:02:04.293376+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -14,8 +14,8 @@
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
-    "total": 175,
-    "easy": 82,
+    "total": 177,
+    "easy": 84,
     "medium": 83,
     "hard": 10
   },
@@ -113,6 +113,18 @@
     }
   ],
   "recentSubmissions": [
+    {
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "url": "https://leetcode.com/problems/find-pivot-index/",
+      "timestamp": "1796405849"
+    },
+    {
+      "title": "Range Sum Query - Immutable",
+      "slug": "range-sum-query-immutable",
+      "url": "https://leetcode.com/problems/range-sum-query-immutable/",
+      "timestamp": "1796404651"
+    },
     {
       "title": "Valid Parentheses",
       "slug": "valid-parentheses",
@@ -220,18 +232,6 @@
       "slug": "word-pattern",
       "url": "https://leetcode.com/problems/word-pattern/",
       "timestamp": "1778374367"
-    },
-    {
-      "title": "Isomorphic Strings",
-      "slug": "isomorphic-strings",
-      "url": "https://leetcode.com/problems/isomorphic-strings/",
-      "timestamp": "1778373359"
-    },
-    {
-      "title": "4Sum II",
-      "slug": "4sum-ii",
-      "url": "https://leetcode.com/problems/4sum-ii/",
-      "timestamp": "1778372592"
     }
   ]
 }
