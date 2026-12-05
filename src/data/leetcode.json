@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-05T12:02:01.958584+00:00",
+  "lastSynced": "2026-12-05T18:01:58.527098+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -14,9 +14,9 @@
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
-    "total": 177,
+    "total": 178,
     "easy": 84,
-    "medium": 83,
+    "medium": 84,
     "hard": 10
   },
   "topicBreakdown": [
@@ -114,6 +114,36 @@
   ],
   "recentSubmissions": [
     {
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "url": "https://leetcode.com/problems/maximum-product-subarray/",
+      "timestamp": "1796492681"
+    },
+    {
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "url": "https://leetcode.com/problems/maximum-subarray/",
+      "timestamp": "1796489627"
+    },
+    {
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "timestamp": "1796486476"
+    },
+    {
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "timestamp": "1796485717"
+    },
+    {
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "timestamp": "1796484761"
+    },
+    {
       "title": "Subarray Sum Equals K",
       "slug": "subarray-sum-equals-k",
       "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
@@ -202,36 +232,6 @@
       "slug": "hamming-distance",
       "url": "https://leetcode.com/problems/hamming-distance/",
       "timestamp": "1793020641"
-    },
-    {
-      "title": "Make Sum Divisible by P",
-      "slug": "make-sum-divisible-by-p",
-      "url": "https://leetcode.com/problems/make-sum-divisible-by-p/",
-      "timestamp": "1778983338"
-    },
-    {
-      "title": "Subarray Sums Divisible by K",
-      "slug": "subarray-sums-divisible-by-k",
-      "url": "https://leetcode.com/problems/subarray-sums-divisible-by-k/",
-      "timestamp": "1778453521"
-    },
-    {
-      "title": "Count Number of Nice Subarrays",
-      "slug": "count-number-of-nice-subarrays",
-      "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
-      "timestamp": "1778441356"
-    },
-    {
-      "title": "Continuous Subarray Sum",
-      "slug": "continuous-subarray-sum",
-      "url": "https://leetcode.com/problems/continuous-subarray-sum/",
-      "timestamp": "1778439494"
-    },
-    {
-      "title": "Subarray Sum Equals K",
-      "slug": "subarray-sum-equals-k",
-      "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
-      "timestamp": "1778376026"
     }
   ]
 }
