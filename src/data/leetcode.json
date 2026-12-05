@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-04T18:02:04.293376+00:00",
+  "lastSynced": "2026-12-05T00:02:14.464710+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -113,6 +113,12 @@
     }
   ],
   "recentSubmissions": [
+    {
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+      "timestamp": "1796421905"
+    },
     {
       "title": "Find Pivot Index",
       "slug": "find-pivot-index",
@@ -226,12 +232,6 @@
       "slug": "subarray-sum-equals-k",
       "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
       "timestamp": "1778376026"
-    },
-    {
-      "title": "Word Pattern",
-      "slug": "word-pattern",
-      "url": "https://leetcode.com/problems/word-pattern/",
-      "timestamp": "1778374367"
     }
   ]
 }
