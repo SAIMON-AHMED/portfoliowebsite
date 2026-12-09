@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-09T12:02:19.357089+00:00",
+  "lastSynced": "2026-12-09T18:01:49.555735+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -113,6 +113,12 @@
     }
   ],
   "recentSubmissions": [
+    {
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+      "timestamp": "1796836625"
+    },
     {
       "title": "Maximum Product Subarray",
       "slug": "maximum-product-subarray",
@@ -226,12 +232,6 @@
       "slug": "valid-sudoku",
       "url": "https://leetcode.com/problems/valid-sudoku/",
       "timestamp": "1793103334"
-    },
-    {
-      "title": "Hamming Distance",
-      "slug": "hamming-distance",
-      "url": "https://leetcode.com/problems/hamming-distance/",
-      "timestamp": "1793020641"
     }
   ]
 }
