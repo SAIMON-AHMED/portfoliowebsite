@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-10T12:02:18.305925+00:00",
+  "lastSynced": "2026-12-10T18:02:26.122140+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -14,9 +14,9 @@
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
-    "total": 179,
+    "total": 180,
     "easy": 84,
-    "medium": 85,
+    "medium": 86,
     "hard": 10
   },
   "topicBreakdown": [
@@ -113,6 +113,18 @@
     }
   ],
   "recentSubmissions": [
+    {
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
+      "url": "https://leetcode.com/problems/merge-intervals/",
+      "timestamp": "1796923633"
+    },
+    {
+      "title": "Binary Subarrays With Sum",
+      "slug": "binary-subarrays-with-sum",
+      "url": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+      "timestamp": "1796921242"
+    },
     {
       "title": "Contiguous Array",
       "slug": "contiguous-array",
@@ -220,18 +232,6 @@
       "slug": "two-sum-ii-input-array-is-sorted",
       "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
       "timestamp": "1795964502"
-    },
-    {
-      "title": "Valid Palindrome",
-      "slug": "valid-palindrome",
-      "url": "https://leetcode.com/problems/valid-palindrome/",
-      "timestamp": "1795882942"
-    },
-    {
-      "title": "Check if Every Row and Column Contains All Numbers",
-      "slug": "check-if-every-row-and-column-contains-all-numbers",
-      "url": "https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/",
-      "timestamp": "1793104504"
     }
   ]
 }
