@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-09T18:01:49.555735+00:00",
+  "lastSynced": "2026-12-10T00:02:50.276732+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -14,9 +14,9 @@
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
-    "total": 178,
+    "total": 179,
     "easy": 84,
-    "medium": 84,
+    "medium": 85,
     "hard": 10
   },
   "topicBreakdown": [
@@ -113,6 +113,12 @@
     }
   ],
   "recentSubmissions": [
+    {
+      "title": "Contiguous Array",
+      "slug": "contiguous-array",
+      "url": "https://leetcode.com/problems/contiguous-array/",
+      "timestamp": "1796840526"
+    },
     {
       "title": "Subarray Sum Equals K",
       "slug": "subarray-sum-equals-k",
@@ -226,12 +232,6 @@
       "slug": "check-if-every-row-and-column-contains-all-numbers",
       "url": "https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/",
       "timestamp": "1793104504"
-    },
-    {
-      "title": "Valid Sudoku",
-      "slug": "valid-sudoku",
-      "url": "https://leetcode.com/problems/valid-sudoku/",
-      "timestamp": "1793103334"
     }
   ]
 }
