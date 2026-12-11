@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-10T18:02:26.122140+00:00",
+  "lastSynced": "2026-12-11T00:03:03.798054+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -14,9 +14,9 @@
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
-    "total": 180,
+    "total": 181,
     "easy": 84,
-    "medium": 86,
+    "medium": 87,
     "hard": 10
   },
   "topicBreakdown": [
@@ -114,10 +114,22 @@
   ],
   "recentSubmissions": [
     {
+      "title": "Non-overlapping Intervals",
+      "slug": "non-overlapping-intervals",
+      "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+      "timestamp": "1796946189"
+    },
+    {
+      "title": "Insert Interval",
+      "slug": "insert-interval",
+      "url": "https://leetcode.com/problems/insert-interval/",
+      "timestamp": "1796944984"
+    },
+    {
       "title": "Merge Intervals",
       "slug": "merge-intervals",
       "url": "https://leetcode.com/problems/merge-intervals/",
-      "timestamp": "1796923633"
+      "timestamp": "1796926555"
     },
     {
       "title": "Binary Subarrays With Sum",
@@ -220,18 +232,6 @@
       "slug": "container-with-most-water",
       "url": "https://leetcode.com/problems/container-with-most-water/",
       "timestamp": "1796074743"
-    },
-    {
-      "title": "Two Sum",
-      "slug": "two-sum",
-      "url": "https://leetcode.com/problems/two-sum/",
-      "timestamp": "1795965870"
-    },
-    {
-      "title": "Two Sum II - Input Array Is Sorted",
-      "slug": "two-sum-ii-input-array-is-sorted",
-      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
-      "timestamp": "1795964502"
     }
   ]
 }
