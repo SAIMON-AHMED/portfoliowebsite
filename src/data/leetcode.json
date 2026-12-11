@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-11T12:02:22.109922+00:00",
+  "lastSynced": "2026-12-11T18:02:07.386299+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -14,8 +14,8 @@
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
-    "total": 181,
-    "easy": 84,
+    "total": 182,
+    "easy": 85,
     "medium": 87,
     "hard": 10
   },
@@ -114,10 +114,28 @@
   ],
   "recentSubmissions": [
     {
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "url": "https://leetcode.com/problems/search-insert-position/",
+      "timestamp": "1797009509"
+    },
+    {
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "url": "https://leetcode.com/problems/binary-search/",
+      "timestamp": "1797008848"
+    },
+    {
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
+      "url": "https://leetcode.com/problems/merge-intervals/",
+      "timestamp": "1797008300"
+    },
+    {
       "title": "Non-overlapping Intervals",
       "slug": "non-overlapping-intervals",
       "url": "https://leetcode.com/problems/non-overlapping-intervals/",
-      "timestamp": "1796946189"
+      "timestamp": "1797006040"
     },
     {
       "title": "Insert Interval",
@@ -214,24 +232,6 @@
       "slug": "subarray-sum-equals-k",
       "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
       "timestamp": "1796155604"
-    },
-    {
-      "title": "Minimum Size Subarray Sum",
-      "slug": "minimum-size-subarray-sum",
-      "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
-      "timestamp": "1796146788"
-    },
-    {
-      "title": "Longest Substring Without Repeating Characters",
-      "slug": "longest-substring-without-repeating-characters",
-      "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
-      "timestamp": "1796140983"
-    },
-    {
-      "title": "Container With Most Water",
-      "slug": "container-with-most-water",
-      "url": "https://leetcode.com/problems/container-with-most-water/",
-      "timestamp": "1796074743"
     }
   ]
 }
