@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-12T12:02:28.099733+00:00",
+  "lastSynced": "2026-12-12T18:01:55.413069+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -14,9 +14,9 @@
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
-    "total": 182,
-    "easy": 85,
-    "medium": 87,
+    "total": 184,
+    "easy": 86,
+    "medium": 88,
     "hard": 10
   },
   "topicBreakdown": [
@@ -113,6 +113,24 @@
     }
   ],
   "recentSubmissions": [
+    {
+      "title": "Koko Eating Bananas",
+      "slug": "koko-eating-bananas",
+      "url": "https://leetcode.com/problems/koko-eating-bananas/",
+      "timestamp": "1797095722"
+    },
+    {
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "url": "https://leetcode.com/problems/first-bad-version/",
+      "timestamp": "1797093107"
+    },
+    {
+      "title": "Find First and Last Position of Element in Sorted Array",
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+      "timestamp": "1797092576"
+    },
     {
       "title": "Sqrt(x)",
       "slug": "sqrtx",
@@ -214,24 +232,6 @@
       "slug": "find-pivot-index",
       "url": "https://leetcode.com/problems/find-pivot-index/",
       "timestamp": "1796405849"
-    },
-    {
-      "title": "Range Sum Query - Immutable",
-      "slug": "range-sum-query-immutable",
-      "url": "https://leetcode.com/problems/range-sum-query-immutable/",
-      "timestamp": "1796404651"
-    },
-    {
-      "title": "Valid Parentheses",
-      "slug": "valid-parentheses",
-      "url": "https://leetcode.com/problems/valid-parentheses/",
-      "timestamp": "1796167160"
-    },
-    {
-      "title": "Top K Frequent Elements",
-      "slug": "top-k-frequent-elements",
-      "url": "https://leetcode.com/problems/top-k-frequent-elements/",
-      "timestamp": "1796165167"
     }
   ]
 }
