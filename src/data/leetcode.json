@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-13T18:02:21.395555+00:00",
+  "lastSynced": "2026-12-14T00:02:43.071050+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -113,6 +113,12 @@
     }
   ],
   "recentSubmissions": [
+    {
+      "title": "Capacity To Ship Packages Within D Days",
+      "slug": "capacity-to-ship-packages-within-d-days",
+      "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+      "timestamp": "1797206524"
+    },
     {
       "title": "Koko Eating Bananas",
       "slug": "koko-eating-bananas",
@@ -226,12 +232,6 @@
       "slug": "subarray-sum-equals-k",
       "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
       "timestamp": "1796421905"
-    },
-    {
-      "title": "Find Pivot Index",
-      "slug": "find-pivot-index",
-      "url": "https://leetcode.com/problems/find-pivot-index/",
-      "timestamp": "1796405849"
     }
   ]
 }
