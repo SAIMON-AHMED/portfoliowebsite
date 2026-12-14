@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-14T12:02:17.111963+00:00",
+  "lastSynced": "2026-12-14T18:02:20.827216+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -14,9 +14,9 @@
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
-    "total": 184,
+    "total": 185,
     "easy": 86,
-    "medium": 88,
+    "medium": 89,
     "hard": 10
   },
   "topicBreakdown": [
@@ -113,6 +113,12 @@
     }
   ],
   "recentSubmissions": [
+    {
+      "title": "Minimum Speed to Arrive on Time",
+      "slug": "minimum-speed-to-arrive-on-time",
+      "url": "https://leetcode.com/problems/minimum-speed-to-arrive-on-time/",
+      "timestamp": "1797269984"
+    },
     {
       "title": "Capacity To Ship Packages Within D Days",
       "slug": "capacity-to-ship-packages-within-d-days",
@@ -226,12 +232,6 @@
       "slug": "maximum-average-subarray-i",
       "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
       "timestamp": "1796484761"
-    },
-    {
-      "title": "Subarray Sum Equals K",
-      "slug": "subarray-sum-equals-k",
-      "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
-      "timestamp": "1796421905"
     }
   ]
 }
