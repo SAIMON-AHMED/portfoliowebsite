@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-14T18:02:20.827216+00:00",
+  "lastSynced": "2026-12-15T00:02:48.293493+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -14,8 +14,8 @@
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
-    "total": 185,
-    "easy": 86,
+    "total": 186,
+    "easy": 87,
     "medium": 89,
     "hard": 10
   },
@@ -114,6 +114,42 @@
   ],
   "recentSubmissions": [
     {
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "url": "https://leetcode.com/problems/happy-number/",
+      "timestamp": "1797291654"
+    },
+    {
+      "title": "Middle of the Linked List",
+      "slug": "middle-of-the-linked-list",
+      "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+      "timestamp": "1797291153"
+    },
+    {
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "url": "https://leetcode.com/problems/linked-list-cycle/",
+      "timestamp": "1797290929"
+    },
+    {
+      "title": "Count Negative Numbers in a Sorted Matrix",
+      "slug": "count-negative-numbers-in-a-sorted-matrix",
+      "url": "https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/",
+      "timestamp": "1797290094"
+    },
+    {
+      "title": "Search a 2D Matrix II",
+      "slug": "search-a-2d-matrix-ii",
+      "url": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+      "timestamp": "1797289471"
+    },
+    {
+      "title": "Search a 2D Matrix",
+      "slug": "search-a-2d-matrix",
+      "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+      "timestamp": "1797288375"
+    },
+    {
       "title": "Minimum Speed to Arrive on Time",
       "slug": "minimum-speed-to-arrive-on-time",
       "url": "https://leetcode.com/problems/minimum-speed-to-arrive-on-time/",
@@ -196,42 +232,6 @@
       "slug": "contiguous-array",
       "url": "https://leetcode.com/problems/contiguous-array/",
       "timestamp": "1796840526"
-    },
-    {
-      "title": "Subarray Sum Equals K",
-      "slug": "subarray-sum-equals-k",
-      "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
-      "timestamp": "1796836625"
-    },
-    {
-      "title": "Maximum Product Subarray",
-      "slug": "maximum-product-subarray",
-      "url": "https://leetcode.com/problems/maximum-product-subarray/",
-      "timestamp": "1796512990"
-    },
-    {
-      "title": "Maximum Subarray",
-      "slug": "maximum-subarray",
-      "url": "https://leetcode.com/problems/maximum-subarray/",
-      "timestamp": "1796489627"
-    },
-    {
-      "title": "Minimum Size Subarray Sum",
-      "slug": "minimum-size-subarray-sum",
-      "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
-      "timestamp": "1796486476"
-    },
-    {
-      "title": "Longest Substring Without Repeating Characters",
-      "slug": "longest-substring-without-repeating-characters",
-      "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
-      "timestamp": "1796485717"
-    },
-    {
-      "title": "Maximum Average Subarray I",
-      "slug": "maximum-average-subarray-i",
-      "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
-      "timestamp": "1796484761"
     }
   ]
 }
