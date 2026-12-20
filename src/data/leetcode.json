@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-20T12:01:46.922369+00:00",
+  "lastSynced": "2026-12-20T18:01:34.808122+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -14,9 +14,9 @@
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
-    "total": 187,
+    "total": 188,
     "easy": 87,
-    "medium": 90,
+    "medium": 91,
     "hard": 10
   },
   "topicBreakdown": [
@@ -113,6 +113,12 @@
     }
   ],
   "recentSubmissions": [
+    {
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "timestamp": "1797785692"
+    },
     {
       "title": "Linked List Cycle II",
       "slug": "linked-list-cycle-ii",
@@ -226,12 +232,6 @@
       "slug": "merge-intervals",
       "url": "https://leetcode.com/problems/merge-intervals/",
       "timestamp": "1796926555"
-    },
-    {
-      "title": "Binary Subarrays With Sum",
-      "slug": "binary-subarrays-with-sum",
-      "url": "https://leetcode.com/problems/binary-subarrays-with-sum/",
-      "timestamp": "1796921242"
     }
   ]
 }
