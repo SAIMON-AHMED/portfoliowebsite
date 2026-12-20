@@ -1,7 +1,7 @@
 {
   "username": "Saimon98",
   "profileUrl": "https://leetcode.com/u/Saimon98/",
-  "lastSynced": "2026-12-19T18:01:38.737697+00:00",
+  "lastSynced": "2026-12-20T00:01:51.058166+00:00",
   "badges": [
     {
       "displayName": "50 Days Badge 2026",
@@ -14,9 +14,9 @@
   ],
   "sourceNote": "Curated algorithmic problem-solving portfolio synchronized via scripts/fetch_leetcode.py",
   "stats": {
-    "total": 186,
+    "total": 187,
     "easy": 87,
-    "medium": 89,
+    "medium": 90,
     "hard": 10
   },
   "topicBreakdown": [
@@ -113,6 +113,12 @@
     }
   ],
   "recentSubmissions": [
+    {
+      "title": "Linked List Cycle II",
+      "slug": "linked-list-cycle-ii",
+      "url": "https://leetcode.com/problems/linked-list-cycle-ii/",
+      "timestamp": "1797715037"
+    },
     {
       "title": "Happy Number",
       "slug": "happy-number",
@@ -226,12 +232,6 @@
       "slug": "binary-subarrays-with-sum",
       "url": "https://leetcode.com/problems/binary-subarrays-with-sum/",
       "timestamp": "1796921242"
-    },
-    {
-      "title": "Contiguous Array",
-      "slug": "contiguous-array",
-      "url": "https://leetcode.com/problems/contiguous-array/",
-      "timestamp": "1796840526"
     }
   ]
 }
